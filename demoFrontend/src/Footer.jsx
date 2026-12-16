@@ -4,7 +4,7 @@ import './Footer.css'
 function Footer() {
   return (
     <div className="footer">
-      <p>Footer</p>
+      <p>Footer 2</p>
     </div>
   )
 }
